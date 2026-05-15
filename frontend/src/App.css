@@ -1,0 +1,85 @@
+:root {
+  --google-blue: #4285f4;
+  --google-red: #db4437;
+  --google-yellow: #f4b400;
+  --google-green: #0f9d58;
+}
+
+.app {
+  font-family: Arial, sans-serif;
+  transition: all 0.5s ease-in-out;
+  padding: 16px;
+}
+
+.app h1 {
+  margin-top: 0;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.left-column {
+  flex: 1;
+}
+
+.right-column {
+  flex: 1;
+}
+
+.setup-json-display {
+  background-color: #f4f4f4;
+  padding: 10px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.user-transcript:before {
+  content: "USER SPEECH: ";
+  background-color: var(--google-yellow);
+  color: black;
+}
+
+.user::before {
+  content: "USER: ";
+  background-color: var(--google-green);
+  color: white;
+}
+
+.assistant:before {
+  content: "GEMINI SPEECH: ";
+  background-color: var(--google-blue);
+  color: white;
+}
+
+.system:before {
+  content: "SYSTEM: ";
+  background-color: var(--google-red);
+  color: white;
+}
+
+.chat-container {
+  border: 1px solid;
+  height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.chat-placeholder {
+  color: #666;
+}
+
+.media-inner {
+  display: flex;
+  gap: 20px;
+}
+
+.video-preview {
+  max-width: 100%;
+}
+
+.device-select {
+  width: 100%;
+  max-width: 300px;
+}
